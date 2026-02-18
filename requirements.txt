@@ -168,7 +168,7 @@ funcy==2.0
     #   dvc
     #   dvc-task
     #   gto
-gcsfs==2026.1.0
+gcsfs==2026.2.0
     # via dvc-gs
 gitdb==4.0.12
     # via gitpython
