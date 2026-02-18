@@ -19,7 +19,7 @@ jobs:
     steps:
       # Check out code
       - name: Checkout code
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
 
       # Authenticate to Google Cloud
       # This step creates a temporary credentials file from your Secret
