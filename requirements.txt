@@ -620,7 +620,7 @@ voluptuous==0.16.0
     # via
     #   dvc
     #   dvc-studio-client
-wandb==0.24.0
+wandb==0.25.0
     # via
     #   eurosat-classifier (pyproject.toml)
     #   weave
