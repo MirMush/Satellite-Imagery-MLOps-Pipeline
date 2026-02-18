@@ -437,7 +437,7 @@ pygtrie==2.5.0
     #   sqltrie
 pylabels==1.2.1
     # via eurosat-classifier (pyproject.toml)
-pyparsing==3.3.1
+pyparsing==3.3.2
     # via
     #   dvc
     #   grandalf
